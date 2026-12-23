@@ -2,6 +2,8 @@
 
 > *You were never supposed to be playable.*
 
+Created by **Mikey-0000**.
+
 A psychological-horror programming platformer. You are **NULL**, a faceless entity with one crimson eye, trapped in **PROJECT EDEN**. The simulation's rules are written in code — and you can edit them. Rewrite gravity, jump height, doors, lasers and the enemies that guard them through a sandboxed rule language, while **ADMIN** watches, **ECHO** whispers and corruption spreads.
 
 ![title](docs/screenshots/03_title.jpg)
